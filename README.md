@@ -84,19 +84,21 @@ Hello! I'm **Lakruwani Pabasara**, a 4th-year BSc (Hons) Information Technology 
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=lakruwanipabasara&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=lakruwanipabasara&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakruwanipabasara&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=lakruwanipabasara&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=lakruwanipabasara&theme=tokyonight&hide_border=true" />
 
 </div>
+
 
 ---
 
